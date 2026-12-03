@@ -1,0 +1,28 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Models\TestRole;
+
+class TestRoleController extends Controller
+{
+    /**
+     * Create a new controller instance.
+     *
+     * @return void
+     */
+    public function __construct()
+    {
+        //
+    }
+
+    public function index()
+    {
+        $role = TestRole::where('flag_aktif', 1)->get();
+        return response()->json([
+            'status' => 200,
+            'data' => $role,
+            'info' => 'Berhasil get data pengujian peran'
+        ], 200);
+    }
+}

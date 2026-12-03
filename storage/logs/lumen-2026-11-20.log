@@ -1,0 +1,2258 @@
+[2026-11-20 19:57:36] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Target [Illuminate\Contracts\Http\Kernel] is not instantiable. in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1109
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(902): Illuminate\Container\Container->notInstantiable('Illuminate\\Cont...')
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\Cont...')
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\Cont...', Array)
+#5 Command line code(1): app('Illuminate\\Cont...')
+#6 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Target [Illuminate\\Contracts\\Http\\Kernel] is not instantiable. in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1109
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(902): Illuminate\\Container\\Container->notInstantiable('Illuminate\\\\Cont...')
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\Cont...')
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\Cont...', Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\Cont...', Array)
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\Cont...', Array)
+#5 Command line code(1): app('Illuminate\\\\Cont...')
+#6 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1109)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 19:57:36] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 19:57:36] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 19:57:36] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 19:58:35] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 19:59:35] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:00:35] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:01:35] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:02:35] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:11:20] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:11:20] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:27:37] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:27:37] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:39:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:39:15] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:40:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:41:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:42:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:43:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:44:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:45:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:46:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:47:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:48:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:49:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:49:15] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:50:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:51:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:52:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:53:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:54:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:55:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:56:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:57:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:58:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:59:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 20:59:15] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:00:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:01:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:02:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:03:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:04:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:05:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:06:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:07:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:08:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:09:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:09:15] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:10:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:11:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:12:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:13:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:14:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:15:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:16:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:17:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:18:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:19:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:19:15] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:20:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:21:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:22:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:23:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:24:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:25:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:26:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:27:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:28:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:29:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:29:15] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:30:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:31:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:31:58] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:32:09] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:32:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:32:33] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:33:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:33:54] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:34:02] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:34:09] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:34:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:35:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:36:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:37:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:38:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:39:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:39:15] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:40:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:41:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:42:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:43:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:44:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:45:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:46:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:47:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:48:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:48:21] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:49:05] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:49:15] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:49:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:50:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:51:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:52:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:53:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:54:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:55:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:56:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:57:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:58:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:59:15] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 21:59:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:00:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:01:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:02:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:03:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:04:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:05:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:06:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:06:24] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:07:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:07:35] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:08:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:09:15] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:09:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:10:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:11:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:12:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:12:48] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:13:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:14:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:15:11] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:15:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:16:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:17:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:18:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:19:15] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:19:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:20:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:21:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:22:02] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:22:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:22:30] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:23:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:24:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:25:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:26:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:27:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:27:32] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:27:44] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:28:11] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:28:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:28:22] local.ERROR: Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to a member function getRoutes() on array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:29:15] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:29:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:30:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:31:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:32:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:33:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:34:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:35:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:36:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:41:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:41:42] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:42:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:43:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:44:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:45:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:46:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:47:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:48:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:49:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:50:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:51:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:51:42] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:52:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:53:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:54:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:55:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:56:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:57:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:58:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 22:59:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 23:00:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 23:01:42] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 23:01:42] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 23:16:46] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 23:16:46] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 23:33:02] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 23:33:02] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 23:49:15] local.ERROR: Uncaught Illuminate\Contracts\Container\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\View\Compilers\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\Container\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\Container\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\Container\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\Container\Container->build('Illuminate\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\Container\Container->resolve('Illuminate\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\Container\Container->make('Illuminate\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\Lumen\Application->make('Illuminate\\View...', Array)
+#7 Command line code(1): app('Illuminate\\View...')
+#8 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Illuminate\\Contracts\\Container\\BindingResolutionException: Unresolvable dependency resolving [Parameter #1 [ <required> $cachePath ]] in class Illuminate\\View\\Compilers\\Compiler in /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124
+Stack trace:
+#0 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(1031): Illuminate\\Container\\Container->unresolvablePrimitive(Object(ReflectionParameter))
+#1 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(962): Illuminate\\Container\\Container->resolvePrimitive(Object(ReflectionParameter))
+#2 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(924): Illuminate\\Container\\Container->resolveDependencies(Array)
+#3 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(774): Illuminate\\Container\\Container->build('Illuminate\\\\View...')
+#4 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php(710): Illuminate\\Container\\Container->resolve('Illuminate\\\\View...', Array)
+#5 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/Application.php(307): Illuminate\\Container\\Container->make('Illuminate\\\\View...', Array)
+#6 /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/laravel/lumen-framework/src/helpers.php(42): Laravel\\Lumen\\Application->make('Illuminate\\\\View...', Array)
+#7 Command line code(1): app('Illuminate\\\\View...')
+#8 {main}
+  thrown at /Users/bsi-2500010/BSI-UII/PROJECT-ZERO/pharma-lab/be/vendor/illuminate/container/Container.php:1124)
+[stacktrace]
+#0 {main}
+"} 
+[2026-11-20 23:49:15] local.ERROR: Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Call to undefined function app_path() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
