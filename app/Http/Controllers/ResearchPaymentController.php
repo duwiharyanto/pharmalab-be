@@ -249,6 +249,7 @@ class ResearchPaymentController extends Controller
                 $invoiceInsertId = DB::table('invoice')->insertGetId($invoicePost);
 
                 //? TAMBAHAN: relasi invoice -> research usage history
+                //? Update flag_sudah_generate_invoice menjadi 1 untuk semua riwayat yang dipilih
                 if (!empty($researchUsageHistoryIds)) {
                     ResearchUsageHistory::whereIn('id', $researchUsageHistoryIds)
                         ->update([
