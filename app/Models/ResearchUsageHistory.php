@@ -12,4 +12,9 @@ class ResearchUsageHistory extends Model
     {
         return $this->belongsTo(SubmissionStatus::class, 'id_status_pengajuan', 'id');
     }
+
+    public function invoice()
+    {
+        return $this->belongsTo(Invoice::class, 'id_invoice', 'id');
+    }
 }

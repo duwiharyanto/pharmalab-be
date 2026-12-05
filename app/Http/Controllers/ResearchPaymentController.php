@@ -194,9 +194,11 @@ class ResearchPaymentController extends Controller
 
             $totalBill = 0;
             $invoiceDetail = [];
+            $researchUsageHistoryIds = []; //? TAMBAHAN: koleksi id riwayat yang dipilih
             foreach ($request->uuid_tagihan as $key => $value) {
                 $findResearchUsageHistory = ResearchUsageHistory::where('uuid', $value)->where('id_status_pengajuan', 11)->where('flag_sudah_generate_invoice', 0)->first();
                 if ($findResearchUsageHistory) {
+                      $researchUsageHistoryIds[] = $findResearchUsageHistory->id; //? TAMBAHAN: menambahkan id riwayat yang dipilih ke dalam array
                     $findResearchUsage = ResearchUsage::where('id_riwayat_penggunaan', $findResearchUsageHistory->id)->get();
                     foreach ($findResearchUsage as $keyRU => $valueRU) {
                         $invDetail['tgl_penambahan_barang'] = $valueRU->created_at;
@@ -210,7 +212,8 @@ class ResearchPaymentController extends Controller
                         array_push($invoiceDetail, $invDetail);
                         $totalBill = $totalBill + $valueRU->harga_total;
                     }
-                    ResearchUsageHistory::where('uuid', $value)->update(['flag_sudah_generate_invoice' => 1]);
+                    //? Dipindah ke bagian akhir setelah invoice berhasil dibuat
+                    // ResearchUsageHistory::where('uuid', $value)->update(['flag_sudah_generate_invoice' => 1]);
                 }
             }
 
@@ -244,6 +247,15 @@ class ResearchPaymentController extends Controller
                     $invoicePost['id_status_pembayaran'] = 3;
                 }
                 $invoiceInsertId = DB::table('invoice')->insertGetId($invoicePost);
+
+                //? TAMBAHAN: relasi invoice -> research usage history
+                if (!empty($researchUsageHistoryIds)) {
+                    ResearchUsageHistory::whereIn('id', $researchUsageHistoryIds)
+                        ->update([
+                            'id_invoice' => $invoiceInsertId,
+                            'flag_sudah_generate_invoice' => 1,
+                            ]);
+                }
 
                 foreach ($invoiceDetail as $keyID => $valueID) {
                     $valueID['id_invoice'] = $invoiceInsertId;
