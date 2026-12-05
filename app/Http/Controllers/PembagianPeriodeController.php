@@ -15,6 +15,131 @@ class PembagianPeriodeController extends Controller
 {
     use FuncValidation;
 
+    public function detail(Request $request)
+    {
+        $error = $this->validation($request->all(), [
+            'uuid' => 'required|string',
+        ]);
+        if ($error) {
+            return response()->json(['status' => 400, 'info' => $error], 400);
+        }
+
+        $periode = DB::table('pembagian_periode')
+            ->where('uuid', $request->uuid)
+            ->where('flag_aktif', 1)
+            ->first();
+
+        if (!$periode) {
+            return response()->json(['status' => 404, 'info' => 'Periode pembagian tidak ditemukan'], 404);
+        }
+
+        $instrument = DB::table('pembagian_instrumen')
+            ->where('id_periode_pembagian', $periode->id)
+            ->where('flag_aktif', 1)
+            ->orderBy('id', 'desc')
+            ->first();
+        $sewaLab = DB::table('pembagian_sewa_lab')
+            ->where('id_periode_pembagian', $periode->id)
+            ->where('flag_aktif', 1)
+            ->orderBy('id', 'desc')
+            ->first();
+
+        $khusus = $instrument
+            ? DB::table('pembagian_instrumen_khusus')
+                ->leftJoin('instrumen', 'instrumen.id', '=', 'pembagian_instrumen_khusus.id_instrumen')
+                ->where('pembagian_instrumen_khusus.id_pembagian_instrumen', $instrument->id)
+                ->where('pembagian_instrumen_khusus.flag_aktif', 1)
+                ->select(
+                    'pembagian_instrumen_khusus.id',
+                    'pembagian_instrumen_khusus.uuid',
+                    'pembagian_instrumen_khusus.id_instrumen',
+                    'instrumen.id_laboratorium',
+                    'pembagian_instrumen_khusus.persentase_pembagian'
+                )
+                ->get()
+            : collect();
+
+        $penerima = DB::table('penerima_pembagian_fee_periode')
+            ->leftJoin('laboratorium', 'laboratorium.id', '=', 'penerima_pembagian_fee_periode.id_laboratorium')
+            ->leftJoin('role', 'role.id', '=', 'penerima_pembagian_fee_periode.id_role')
+            ->leftJoin('status_pembayaran', 'status_pembayaran.id', '=', 'penerima_pembagian_fee_periode.id_status_pembayaran')
+            ->where('penerima_pembagian_fee_periode.id_pembagian_periode', $periode->id)
+            ->where('penerima_pembagian_fee_periode.flag_aktif', 1)
+            ->select(
+                'penerima_pembagian_fee_periode.*',
+                'laboratorium.nama_laboratorium',
+                'role.nama_role',
+                'status_pembayaran.id as status_pembayaran_id',
+                'status_pembayaran.nama as status_pembayaran'
+            )
+            ->orderBy('laboratorium.nama_laboratorium')
+            ->orderBy('role.nama_role')
+            ->get();
+
+        $periode->periode_pembayaran = $periode->nama_periode.' ('
+            .Carbon::parse($periode->tgl_mulai_periode)->locale('id')->isoFormat('D MMMM YYYY').' - '
+            .Carbon::parse($periode->tgl_selesai_periode)->locale('id')->isoFormat('D MMMM YYYY').')';
+
+        return response()->json([
+            'status' => 200,
+            'data' => [
+                'periode' => $periode,
+                'pembagian_instrumen' => $instrument,
+                'khusus' => $khusus,
+                'pembagian_sewa_lab' => $sewaLab,
+                'penerima' => $penerima,
+            ],
+            'info' => 'Berhasil get detail pembagian periode',
+        ], 200);
+    }
+
+    public function markTransferred(Request $request)
+    {
+        $error = $this->validation($request->all(), [
+            'uuid_penerima' => 'required|array|min:1',
+            'uuid_penerima.*' => 'required|string',
+        ]);
+        if ($error) {
+            return response()->json(['status' => 400, 'info' => $error], 400);
+        }
+
+        $uuids = array_values(array_unique($request->input('uuid_penerima')));
+        DB::beginTransaction();
+
+        try {
+            $recipients = DB::table('penerima_pembagian_fee_periode')
+                ->whereIn('uuid', $uuids)
+                ->where('flag_aktif', 1)
+                ->get(['id', 'uuid']);
+
+            if ($recipients->count() !== count($uuids)) {
+                DB::rollBack();
+                return response()->json([
+                    'status' => 404,
+                    'info' => 'Satu atau lebih penerima pembagian fee tidak ditemukan',
+                ], 404);
+            }
+
+            DB::table('penerima_pembagian_fee_periode')
+                ->whereIn('uuid', $uuids)
+                ->update(['id_status_pembayaran' => 3]);
+
+            DB::commit();
+
+            return response()->json([
+                'status' => 200,
+                'data' => [
+                    'uuid_penerima' => $uuids,
+                    'id_status_pembayaran' => 3,
+                ],
+                'info' => 'Status transfer penerima pembagian fee berhasil diperbarui',
+            ], 200);
+        } catch (Exception $e) {
+            DB::rollBack();
+            return response()->json(['status' => 500, 'info' => $e->getMessage()], 500);
+        }
+    }
+
     public function index(Request $request)
     {
         $query = DB::table('pembagian_periode')
