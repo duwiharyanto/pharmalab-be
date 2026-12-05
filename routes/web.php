@@ -139,6 +139,8 @@ $router->group([ 'prefix' => '/', 'middleware' => ['auth'] ], function () use ($
     $router->get('instrument-recap', 'InstrumentRecapController@index');
 
     $router->get('pembagian-periode', 'PembagianPeriodeController@index');
+    $router->get('pembagian-periode/detail', 'PembagianPeriodeController@detail');
+    $router->put('pembagian-periode/transfer', 'PembagianPeriodeController@markTransferred');
     $router->post('pembagian-periode', 'PembagianPeriodeController@save');
     $router->put('pembagian-periode', 'PembagianPeriodeController@save');
 
