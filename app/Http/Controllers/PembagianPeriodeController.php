@@ -70,7 +70,7 @@ class PembagianPeriodeController extends Controller
                 'laboratorium.nama_laboratorium',
                 'role.nama_role',
                 'status_pembayaran.id as status_pembayaran_id',
-                'status_pembayaran.nama as status_pembayaran'
+                'status_pembayaran.status_pembayaran as status_pembayaran'
             )
             ->orderBy('laboratorium.nama_laboratorium')
             ->orderBy('role.nama_role')
