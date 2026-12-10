@@ -63,6 +63,7 @@ class PembagianPeriodeController extends Controller
             ->leftJoin('laboratorium', 'laboratorium.id', '=', 'penerima_pembagian_fee_periode.id_laboratorium')
             ->leftJoin('role', 'role.id', '=', 'penerima_pembagian_fee_periode.id_role')
             ->leftJoin('status_pembayaran', 'status_pembayaran.id', '=', 'penerima_pembagian_fee_periode.id_status_pembayaran')
+            ->leftJoin('user', 'user.id', '=', 'penerima_pembagian_fee_periode.id_user')
             ->where('penerima_pembagian_fee_periode.id_pembagian_periode', $periode->id)
             ->where('penerima_pembagian_fee_periode.flag_aktif', 1)
             ->select(
@@ -70,8 +71,18 @@ class PembagianPeriodeController extends Controller
                 'laboratorium.nama_laboratorium',
                 'role.nama_role',
                 'status_pembayaran.id as status_pembayaran_id',
-                'status_pembayaran.status_pembayaran as status_pembayaran'
+                'status_pembayaran.status_pembayaran as status_pembayaran',
+                'user.nama',
+                'user.no_induk'
             )
+            ->selectRaw('(
+                SELECT COUNT(*)
+                FROM penelitian
+                INNER JOIN status_pengajuan_penelitian
+                    ON status_pengajuan_penelitian.id = penelitian.id_status_pengajuan
+                WHERE penelitian.id_laboratorium = penerima_pembagian_fee_periode.id_laboratorium
+                  AND status_pengajuan_penelitian.kd_status_pengajuan NOT IN (8, 9)
+            ) as jlh_masih_berlangsung')
             ->orderBy('laboratorium.nama_laboratorium')
             ->orderBy('role.nama_role')
             ->get();
