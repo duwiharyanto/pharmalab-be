@@ -32,20 +32,21 @@ class ItemController extends Controller
         if (isset($request->uuid) && $request->uuid != '') {
             $where[] = ['uuid', $request->uuid];
         }
-        if ($request->flag_stok != 'all') {
+        //? Filter berdasarkan flag_stok (1 = ada stok, 0 = habis stok)
+        if ($request->filled('flag_stok') && $request->flag_stok != 'all') {
             if ($request->flag_stok == 1) {
-                $where[] = ['jml_stok' , '>', 0];
+                $where[] = ['jml_stok', '>', 0];
             } else if ($request->flag_stok == 0) {
-                $where[] = ['jml_stok' , '<=', 0];
+                $where[] = ['jml_stok', '<=', 0];
             }
         }
         $item = Item::with(['lab', 'research_lab_item', 'research_usage' => function ($query) {
             $query->where('id_jenis_barang', 2)->get();
         }])->where($where)->where(function ($query) use ($request) {
             if (isset($request->search)) {
-                return $query->where('kd_bahan', 'like', '%'.$request->search.'%')
-                ->orWhere('nama_bahan', 'like', '%'.$request->search.'%')
-                ->orWhere('keterangan', 'like', '%'.$request->search.'%');
+                return $query->where('kd_bahan', 'like', '%' . $request->search . '%')
+                    ->orWhere('nama_bahan', 'like', '%' . $request->search . '%')
+                    ->orWhere('keterangan', 'like', '%' . $request->search . '%');
             } else {
                 return $query;
             }
@@ -73,9 +74,9 @@ class ItemController extends Controller
         }
         $item = Item::with('lab')->where('flag_aktif', 1)->where($where)->where(function ($query) use ($request) {
             if (isset($request->search)) {
-                return $query->where('kd_bahan', 'like', '%'.$request->search.'%')
-                ->orWhere('nama_bahan', 'like', '%'.$request->search.'%')
-                ->orWhere('keterangan', 'like', '%'.$request->search.'%');
+                return $query->where('kd_bahan', 'like', '%' . $request->search . '%')
+                    ->orWhere('nama_bahan', 'like', '%' . $request->search . '%')
+                    ->orWhere('keterangan', 'like', '%' . $request->search . '%');
             } else {
                 return $query;
             }
@@ -108,7 +109,7 @@ class ItemController extends Controller
 
         $error = $this->validation($request->all(), $rules);
 
-        if($error != null) {
+        if ($error != null) {
             return response()->json([
                 'status' => 400,
                 'info' => $error,
@@ -141,13 +142,12 @@ class ItemController extends Controller
                 'data' => $request->all(),
                 'info' => 'Data bahan berhasil disimpan'
             ], 201);
-
-        }catch (Exception $e) {
+        } catch (Exception $e) {
             DB::rollBack();
             return response()->json([
                 'status' => 500,
                 'info' => $e->getMessage()
-            ],500);
+            ], 500);
         }
     }
 
@@ -174,7 +174,7 @@ class ItemController extends Controller
 
         $error = $this->validation($request->all(), $rules);
 
-        if($error != null) {
+        if ($error != null) {
             return response()->json([
                 'status' => 400,
                 'info' => $error,
@@ -208,13 +208,12 @@ class ItemController extends Controller
                 'data' => $request->all(),
                 'info' => 'Data bahan berhasil diupdate'
             ], 200);
-
-        }catch (Exception $e) {
+        } catch (Exception $e) {
             DB::rollBack();
             return response()->json([
                 'status' => 500,
                 'info' => $e->getMessage()
-            ],500);
+            ], 500);
         }
     }
 
@@ -228,7 +227,7 @@ class ItemController extends Controller
 
         $error = $this->validation($request->all(), $rules);
 
-        if($error != null) {
+        if ($error != null) {
             return response()->json([
                 'status' => 400,
                 'info' => $error,
@@ -248,13 +247,12 @@ class ItemController extends Controller
                 'data' => $request->all(),
                 'info' => 'Data bahan berhasil diupdate'
             ], 200);
-
-        }catch (Exception $e) {
+        } catch (Exception $e) {
             DB::rollBack();
             return response()->json([
                 'status' => 500,
                 'info' => $e->getMessage()
-            ],500);
+            ], 500);
         }
     }
 
@@ -267,7 +265,7 @@ class ItemController extends Controller
 
         $error = $this->validation($request->all(), $rules);
 
-        if($error != null) {
+        if ($error != null) {
             return response()->json([
                 'status' => 400,
                 'info' => $error,
@@ -283,7 +281,7 @@ class ItemController extends Controller
                 return response()->json([
                     'status' => 500,
                     'info' => 'Data bahan tidak dapat dihapus'
-                ],500);
+                ], 500);
             } else {
 
                 Item::where('uuid', $request->uuid)->delete();
@@ -295,13 +293,12 @@ class ItemController extends Controller
                     'info' => 'Data bahan berhasil dihapus'
                 ], 200);
             }
-
-        }catch (Exception $e) {
+        } catch (Exception $e) {
             DB::rollBack();
             return response()->json([
                 'status' => 500,
                 'info' => $e->getMessage()
-            ],500);
+            ], 500);
         }
     }
 }
