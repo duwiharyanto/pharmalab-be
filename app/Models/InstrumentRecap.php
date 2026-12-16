@@ -22,7 +22,7 @@ class InstrumentRecap extends Model
                 u.nama,
                 l.kd_laboratorium,
                 l.nama_laboratorium,
-                CONCAT(pp.tgl_penggunaan, ' ', pp.jam_mulai, '-', pp.jam_selesai)   AS jadwal,
+                pp.tgl_penggunaan AS jadwal,
                 CONCAT(pp.jlh_penggunaan, ' ', pp.satuan)                           AS durasi_jumlah
             FROM penelitian_penggunaan pp
             JOIN penelitian p           ON p.id  = pp.id_penelitian
