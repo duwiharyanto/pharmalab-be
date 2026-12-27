@@ -47,15 +47,6 @@ class SubmissionLabFreeController extends Controller
                 return (int) explode('/', $item->no_surat)[0];
             })
             ->max();
-
-        //? Ambil nomor urut terbesar dari semua data (tidak reset per bulan/tahun)
-        // $lastUrut = SubmissionLabFree::whereNotNull('no_surat')
-        //     ->get()
-        //     ->map(function ($item) {
-        //         return (int) explode('/', $item->no_surat)[0];
-        //     })
-        //     ->max();
-
         $urut = ($lastUrut ?? 0) + 1;
 
         return $urut.'/LabFar/'.$bulanRomawi.'/'.$tahun;
@@ -362,6 +353,7 @@ class SubmissionLabFreeController extends Controller
                         if (!$hasUnverifed) {
                             $submissionLabFreeUpdate = [
                                 'id_status_bebas_lab' => 2,
+                                'no_surat' => $this->generateNomorSurat(),
                             ];
                             SubmissionLabFree::where('id', $latestUpdateLabFree->id_pengajuan_bebas_lab)->update($submissionLabFreeUpdate);
                         }
