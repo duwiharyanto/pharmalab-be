@@ -90,6 +90,7 @@ $router->group([ 'prefix' => '/', 'middleware' => ['auth'] ], function () use ($
     $router->get('submission-lab-free/verification', 'SubmissionLabFreeController@verificationList');
     $router->put('submission-lab-free/verification', 'SubmissionLabFreeController@verification');
     $router->put('submission-lab-free/print', 'SubmissionLabFreeController@print');
+    $router->put('submission-lab-free/verification-as-laboran', 'SubmissionLabFreeController@verificationAsLaboran');
     
     $router->get('research-type', 'ResearchTypeController@index');
     $router->get('research-purpose', 'ResearchPurposeController@index');

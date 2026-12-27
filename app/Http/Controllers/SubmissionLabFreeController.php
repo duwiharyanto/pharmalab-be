@@ -13,6 +13,7 @@ use Exception;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Log;
 
 class SubmissionLabFreeController extends Controller
 {
@@ -27,12 +28,46 @@ class SubmissionLabFreeController extends Controller
         //
     }
 
+    /**
+     * Generate nomor surat bebas lab
+     * Format: [Urut]/LabFar/[BulanRomawi]/[Tahun 2 digit], contoh: 3/LabFar/VII/26
+     * Nomor urut increment dari nomor surat yang sudah ada pada bulan & tahun berjalan
+     */
+    private function generateNomorSurat()
+    {
+        $now = Carbon::now();
+        $bulanRomawi = ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'][$now->month - 1];
+        $tahun = $now->format('y');
+
+        //? Ambil nomor urut terbesar yang sudah ada pada bulan & tahun berjalan
+        $lastUrut = SubmissionLabFree::whereNotNull('no_surat')
+            ->where('no_surat', 'like', '%/LabFar/'.$bulanRomawi.'/'.$tahun)
+            ->get()
+            ->map(function ($item) {
+                return (int) explode('/', $item->no_surat)[0];
+            })
+            ->max();
+
+        //? Ambil nomor urut terbesar dari semua data (tidak reset per bulan/tahun)
+        // $lastUrut = SubmissionLabFree::whereNotNull('no_surat')
+        //     ->get()
+        //     ->map(function ($item) {
+        //         return (int) explode('/', $item->no_surat)[0];
+        //     })
+        //     ->max();
+
+        $urut = ($lastUrut ?? 0) + 1;
+
+        return $urut.'/LabFar/'.$bulanRomawi.'/'.$tahun;
+    }
+
     public function index(Request $request)
     {
         $response = Http::withHeaders([
             'Authorization' => $request->header('Authorization')
         ])->get('https://www.googleapis.com/oauth2/v1/userinfo?alt=json')->json();
         $user = null;
+        //? Jika flag_officer tidak ada atau tidak sama dengan 1, maka user akan diambil dari google_id
         if (!isset($request->flag_officer) || $request->flag_officer != '1') {
             $user = User::where('google_id', $response['id'])->where('flag_delete', 0)->first();
         }
@@ -151,7 +186,10 @@ class SubmissionLabFreeController extends Controller
             ])->get('https://www.googleapis.com/oauth2/v1/userinfo?alt=json')->json();
             $user = User::where('google_id', $response['id'])->where('flag_delete', 0)->first();
 
-            $findSubmissionLabFree = SubmissionLabFree::where('id_user', $user->id)->where('id_status_bebas_lab', '<>', 5)->first();
+            $findSubmissionLabFree = SubmissionLabFree::where('id_user', $user->id)
+            ->where('id_status_bebas_lab', '<>', 5)
+            ->where('flag_aktif', 1)
+            ->first();
 
             if (!$findSubmissionLabFree) {
                 $findNotDoneResearch = Research::where('id_user', $user->id)
@@ -323,7 +361,7 @@ class SubmissionLabFreeController extends Controller
         
                         if (!$hasUnverifed) {
                             $submissionLabFreeUpdate = [
-                                'id_status_bebas_lab' => 2
+                                'id_status_bebas_lab' => 2,
                             ];
                             SubmissionLabFree::where('id', $latestUpdateLabFree->id_pengajuan_bebas_lab)->update($submissionLabFreeUpdate);
                         }
@@ -382,5 +420,87 @@ class SubmissionLabFreeController extends Controller
             'data' => $data,
             'info' => 'Berhasil get data check dapat mengajukan'
         ], 200);
+    }
+    //? Fungsi aproval pengajuan bebas lab oleh petugas pembayaran sebagai laboran
+    public function verificationAsLaboran(Request $request)
+    {
+        $requestData = $request->all();
+        $rules = [
+            'uuid' => 'required',
+            'role' => 'required',
+            'flag_persetujuan' => 'required',
+            'catatan' => '',
+        ];
+
+        $error = $this->validation($request->all(), $rules);
+
+        if($error != null) {
+            return response()->json([
+                'status' => 400,
+                'info' => $error,
+            ], 400);
+        }
+
+        try {
+            DB::beginTransaction();
+
+            $response = Http::withHeaders([
+                'Authorization' => $request->header('Authorization')
+            ])->get('https://www.googleapis.com/oauth2/v1/userinfo?alt=json')->json();
+            $user = User::where('google_id', $response['id'])->where('flag_delete', 0)->first();
+
+            //? aproval pengajuan bebas lab oleh petugas pembayaran sebagai laboran
+            if (strtolower($requestData['role']) == 'petugas pembayaran'){
+                $verification['id_user_verifikator'] = $user->id;
+                $verification['tgl_verif'] = Carbon::now();
+                $verification['flag_verif'] = $requestData['flag_persetujuan'];
+                $verification['catatan'] = $requestData['catatan'];
+                $verification['user_updated'] = $user->id;
+                SubmissionLabFreeDetail::where('uuid', $requestData['uuid'])->update($verification);
+
+                $latestUpdateLabFree = SubmissionLabFreeDetail::where('uuid', $requestData['uuid'])->first();
+                if ($requestData['flag_persetujuan'] == 1) {
+                    //? Jika semua detail pengajuan bebas lab sudah diverifikasi, maka status pengajuan bebas lab akan berubah menjadi 2 (disetujui)
+                    if ($latestUpdateLabFree) {
+                        //? Cek apakah semua detail pengajuan bebas lab sudah diverifikasi
+                        $allDetail = SubmissionLabFreeDetail::where('id_pengajuan_bebas_lab', $latestUpdateLabFree->id_pengajuan_bebas_lab)->get();
+                        $hasUnverifed = false;
+                        //? Cek apakah ada detail pengajuan bebas lab yang belum diverifikasi
+                        foreach ($allDetail as $key => $value) {
+                            if ($value->flag_verif != 1) {
+                                $hasUnverifed = true;
+                            }
+                        }
+                        //? Jika semua detail pengajuan bebas lab sudah diverifikasi, maka status pengajuan bebas lab akan berubah menjadi 2 (disetujui)
+                        if (!$hasUnverifed) {
+                            //? Generate nomor surat sebelum update pengajuan bebas lab
+                            $submissionLabFreeUpdate = [
+                                'id_status_bebas_lab' => 2,
+                                'no_surat' => $this->generateNomorSurat()
+                            ];
+                            SubmissionLabFree::where('id', $latestUpdateLabFree->id_pengajuan_bebas_lab)->update($submissionLabFreeUpdate);
+                        }
+                    }
+                } else {
+                    $submissionLabFreeUpdate = [
+                        'id_status_bebas_lab' => 4
+                    ];
+                    SubmissionLabFree::where('id', $latestUpdateLabFree->id_pengajuan_bebas_lab)->update($submissionLabFreeUpdate);
+                }
+            }
+            DB::commit();
+            return response()->json([
+                'status' => 200,
+                'data' => $request->all(),
+                'info' => 'Data pengajuan bebas lab berhasil diverif'
+            ], 201);
+
+        }catch (Exception $e) {
+            DB::rollBack();
+            return response()->json([
+                'status' => 500,
+                'info' => $e->getMessage()
+            ],500);
+        }
     }
 }
