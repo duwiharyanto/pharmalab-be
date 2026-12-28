@@ -31,17 +31,18 @@ class SubmissionLabFreeController extends Controller
     /**
      * Generate nomor surat bebas lab
      * Format: [Urut]/LabFar/[BulanRomawi]/[Tahun 2 digit], contoh: 3/LabFar/VII/26
-     * Nomor urut increment dari nomor surat yang sudah ada pada bulan & tahun berjalan
+     * Nomor urut increment dari nomor surat yang sudah ada pada tahun berjalan (reset per tahun)
      */
     private function generateNomorSurat()
     {
         $now = Carbon::now();
         $bulanRomawi = ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'][$now->month - 1];
         $tahun = $now->format('y');
+        $laboratoryCode = 'LabFar';
 
-        //? Ambil nomor urut terbesar yang sudah ada pada bulan & tahun berjalan
+        //? Ambil nomor urut terbesar yang sudah ada pada tahun berjalan (semua bulan)
         $lastUrut = SubmissionLabFree::whereNotNull('no_surat')
-            ->where('no_surat', 'like', '%/LabFar/'.$bulanRomawi.'/'.$tahun)
+            ->where('no_surat', 'like', '%/'.$laboratoryCode.'/%/'.$tahun)
             ->get()
             ->map(function ($item) {
                 return (int) explode('/', $item->no_surat)[0];
@@ -49,7 +50,7 @@ class SubmissionLabFreeController extends Controller
             ->max();
         $urut = ($lastUrut ?? 0) + 1;
 
-        return $urut.'/LabFar/'.$bulanRomawi.'/'.$tahun;
+        return $urut.'/'.$laboratoryCode.'/'.$bulanRomawi.'/'.$tahun;
     }
 
     public function index(Request $request)
