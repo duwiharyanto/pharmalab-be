@@ -15,12 +15,14 @@ use App\Models\ResearchUsage;
 use App\Models\ResearchUsageHistory;
 use App\Models\ReturnDeposit;
 use App\Models\User;
+use App\Models\UserAdmin;
 use App\Models\VwResearchUsageGroup;
 use App\Utils\FuncValidation;
 use Exception;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Str;
 
 class ResearchController extends Controller
@@ -583,6 +585,26 @@ class ResearchController extends Controller
         }
     }
 
+    /**
+     * Cek otoritas user login sebagai Petugas Pembayaran untuk suatu penelitian.
+     * User harus terdaftar di laboratorium_admin pada laboratorium yang dituju penelitian.
+     *
+     * @param  \App\Models\User      $user
+     * @param  \App\Models\Research  $research
+     * @return bool
+     */
+    private function isAuthorizedPetugasPembayaran($user, $research)
+    {
+        if (!$research || !$research->id_laboratorium) {
+            return false;
+        }
+
+        return UserAdmin::where('id_user', $user->id)
+            ->where('id_laboratorium', $research->id_laboratorium)
+            ->where('flag_aktif', 1)
+            ->exists();
+    }
+
     public function verification(Request $request)
     {
         $requestData = $request->all();
@@ -616,14 +638,31 @@ class ResearchController extends Controller
             $researchPost['user_updated'] = $user->nama;
             $researchPost['updated_at'] = \Carbon\Carbon::now();
 
-            if ($requestData['role'] == 'Kalab') {
+            //? normalisasi role: lowercase & hilangkan spasi agar percabangan aman
+            $role = strtolower(str_replace(' ', '', $requestData['role']));
+
+            if ($role == 'kalab') {
                 if ($request->flag_persetujuan == '1') {
                     $researchPost['id_status_pengajuan'] = 2;
                 } else {
                     $researchPost['id_status_pengajuan'] = 9;
                 }
                 Research::where('uuid', $requestData['uuid_penelitian'])->update($researchPost);
-            } else if ($requestData['role'] == 'Laboran') {
+            } else if ($role == 'laboran' || $role == 'petugaspembayaran') {
+
+                //? guard khusus petugas pembayaran: hanya user yang terdaftar sebagai admin laboratorium yang dituju penelitian
+                if ($role == 'petugaspembayaran') {
+                    $researchGuard = Research::where('uuid', $requestData['uuid_penelitian'])->first();
+                    if (!$this->isAuthorizedPetugasPembayaran($user, $researchGuard)) {
+                        DB::rollBack();
+                        Log::warning('Unauthorized access attempt by user ID ' . $user->id . ' for research UUID ' . $requestData['uuid_penelitian']);
+                        return response()->json([
+                            'status' => 403,
+                            'info' => 'Anda tidak berhak memverifikasi pengajuan ini, karena laboratorium yang dituju penelitian bukan laboratorium yang Anda kelola.'
+                        ], 403);
+                    }
+                }
+
                 if ($request->flag_persetujuan == '1') {
                     $researchPost['id_status_pengajuan'] = 3;
 
